@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MLN Rankings</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="site-header card-3d">
+      <div class="brand">
+        <img src="logo.png" alt="MLN logo" class="brand-logo" />
+        <div>
+          <h1>Community Rankings</h1>
+          <p>Track your progress and climb the leaderboard</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="organizer.html">Organizer</a>
+        <a href="register.html">Register</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section">
+        <h2>🏆 MLN Leaderboard</h2>
+        <div class="rankings-stats">
+          <div class="stat-card card-3d">
+            <span class="stat-value" id="total-ranked">0</span>
+            <span class="stat-label">ranked teams</span>
+          </div>
+          <div class="stat-card card-3d">
+            <span class="stat-value" id="total-points">0</span>
+            <span class="stat-label">points awarded</span>
+          </div>
+          <div class="stat-card card-3d">
+            <span class="stat-value" id="tournaments-completed">0</span>
+            <span class="stat-label">tournaments completed</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="rankings-container">
+          <div class="rankings-table card-3d">
+            <div class="table-header">
+              <span>Rank</span>
+              <span>Team</span>
+              <span>Captain</span>
+              <span>Points</span>
+              <span>Wins</span>
+              <span>Tournaments</span>
+            </div>
+            <div id="rankings-list" class="rankings-list">
+              <!-- Rankings will be populated here -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>📊 Points System</h2>
+        <div class="points-system">
+          <div class="points-card card-3d">
+            <h4>🏅 Tournament Placements</h4>
+            <ul>
+              <li><strong>1st Place:</strong> 100 points</li>
+              <li><strong>2nd Place:</strong> 75 points</li>
+              <li><strong>3rd Place:</strong> 50 points</li>
+              <li><strong>4th Place:</strong> 25 points</li>
+              <li><strong>Participation:</strong> 10 points</li>
+            </ul>
+          </div>
+
+          <div class="points-card card-3d">
+            <h4>⚔️ Match Performance</h4>
+            <ul>
+              <li><strong>Match Win:</strong> +20 points</li>
+              <li><strong>Series Win:</strong> +50 points</li>
+              <li><strong>Tournament Champion:</strong> +100 bonus points</li>
+            </ul>
+          </div>
+
+          <div class="points-card card-3d">
+            <h4>🎯 Achievement Bonuses</h4>
+            <ul>
+              <li><strong>Perfect Tournament:</strong> +200 points</li>
+              <li><strong>Most Valuable Player:</strong> +75 points</li>
+              <li><strong>Team Spirit Award:</strong> +50 points</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>🏆 Hall of Fame</h2>
+        <div class="hall-of-fame">
+          <div class="hof-card card-3d">
+            <div class="hof-rank">🥇</div>
+            <div class="hof-content">
+              <h4>Champion Title</h4>
+              <p>Awarded to teams that win major tournaments</p>
+            </div>
+          </div>
+
+          <div class="hof-card card-3d">
+            <div class="hof-rank">🥈</div>
+            <div class="hof-content">
+              <h4>Runner-up Title</h4>
+              <p>Recognition for consistent high performance</p>
+            </div>
+          </div>
+
+          <div class="hof-card card-3d">
+            <div class="hof-rank">🥉</div>
+            <div class="hof-content">
+              <h4>Top 3 Finisher</h4>
+              <p>Achievement for reaching tournament podiums</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>MLN Rankings</h4>
+          <p>Compete, climb, and become a legend</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="dashboard.html">Tournaments</a>
+          <a href="register.html">Register</a>
+        </div>
+        <div class="footer-section">
+          <h4>Support</h4>
+          <p>Contact organizers for ranking inquiries</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Mobile Legends Nigeria Community. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+  <script>
+    // Initialize rankings page when page loads
+    document.addEventListener('DOMContentLoaded', function() {
+      renderRankings();
+    });
+  </script>
+</body>
+</html></content>
+<parameter name="filePath">C:\Users\Venum\MLNC-Tournament-Organizer\rankings.html

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile Legends Nigeria Community</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="site-header card-3d">
+      <div class="brand">
+        <img src="logo.png" alt="MLN logo" class="brand-logo" />
+        <div>
+          <h1>Mobile Legends Nigeria Community</h1>
+          <p>Manage tournaments, teams, and match flow with a modern organizer dashboard.</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rankings.html">Rankings</a>
+        <a href="organizer.html">Organizer</a>
+        <a href="register.html">Register</a>
+      </nav>
+        <a href="#modes">Modes</a>
+        <a href="register.html">Registration</a>
+        <a href="#dashboard">Dashboard</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-copy card-3d">
+        <h2>Virtual tournament control for MLN</h2>
+        <p>Run single-elimination, double-elimination, or group-stage events with polished web tools made for Mobile Legends Nigeria.</p>
+        <a class="hero-button" href="register.html">Register a team</a>
+      </div>
+      <div class="hero-panel card-3d">
+        <div class="hero-metric">
+          <span class="metric-value" id="team-count">0</span>
+          <span class="metric-label">registered teams</span>
+        </div>
+        <div class="hero-metric">
+          <span class="metric-value" id="match-count">0</span>
+          <span class="metric-label">matches planned</span>
+        </div>
+        <div class="hero-metric">
+          <span class="metric-value">3</span>
+          <span class="metric-label">tournament formats</span>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section class="section" id="features">
+        <h2>Why MLN</h2>
+        <div class="grid-3">
+          <article class="tile card-3d">
+            <h3>Immersive 3D feel</h3>
+            <p>Floating panels, depth shadows, and glass-like cards give the dashboard a futuristic event look.</p>
+          </article>
+          <article class="tile card-3d">
+            <h3>Flexible tournament modes</h3>
+            <p>Choose single elimination, double elimination, or group-stage play for each event.</p>
+          </article>
+          <article class="tile card-3d">
+            <h3>Event-ready tools</h3>
+            <p>Team management, bracket building, match scheduling and results tracking in one interface.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="modes">
+        <h2>Tournament modes</h2>
+        <div class="mode-grid">
+          <article class="mode-card card-3d">
+            <h3>Single elimination</h3>
+            <p>Fast knockout tournaments with winners progressing each round.</p>
+          </article>
+          <article class="mode-card card-3d">
+            <h3>Double elimination</h3>
+            <p>Give teams a second chance with winners and losers bracket flow.</p>
+          </article>
+          <article class="mode-card card-3d">
+            <h3>Group stage</h3>
+            <p>Round robin groups, standings, and automatic match scheduling for pool play.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="dashboard">
+        <div class="section-split">
+          <div class="card-3d panel-info">
+            <h2>Event control</h2>
+            <p>Select your tournament format, add schedule details, and generate the bracket automatically.</p>
+            <div class="form-inline">
+              <label>Mode
+                <select id="mode-select">
+                  <option value="single">Single Elimination</option>
+                  <option value="double">Double Elimination</option>
+                  <option value="group">Group Stage</option>
+                </select>
+              </label>
+              <label>Date <input type="date" id="tournament-date" /></label>
+              <label>Start time <input type="time" id="start-time" /></label>
+              <button id="generate-tournament" class="button-primary">Generate event</button>
+              <button id="complete-tournament" class="button-secondary" style="margin-left: 10px;">Complete Tournament</button>
+            </div>
+          </div>
+
+          <div class="card-3d panel-info">
+            <h3>Ready teams</h3>
+            <ul id="team-list" class="team-list"></ul>
+          </div>
+        </div>
+
+        <div class="card-3d bracket-panel">
+          <div class="panel-header">
+            <h2>Bracket view</h2>
+            <span id="bracket-mode-label" class="muted">No event generated yet</span>
+          </div>
+          <div id="bracket-container" class="bracket"></div>
+        </div>
+
+        <div class="card-3d panel-info">
+          <h2>Match list</h2>
+          <ul id="match-list" class="match-list"></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

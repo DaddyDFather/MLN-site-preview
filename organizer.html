@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MLN Tournament Organizer Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="site-header card-3d">
+      <div class="brand">
+        <img src="logo.png" alt="MLN logo" class="brand-logo" />
+        <div>
+          <h1>Tournament Organizer Dashboard</h1>
+          <p>Create and manage tournaments for team captains to sign up.</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rankings.html">Rankings</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="register.html">Register</a>
+      </nav>
+        <a href="register.html">Registration</a>
+        <a href="#create">Create</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-copy card-3d">
+        <h2>Create tournaments for MLN</h2>
+        <p>Set up events with different modes, dates, and details for team captains to register their squads.</p>
+        <a class="hero-button" href="#create">Create New Tournament</a>
+      </div>
+      <div class="hero-panel card-3d">
+        <div class="hero-metric">
+          <span class="metric-value" id="tournament-count">0</span>
+          <span class="metric-label">tournaments created</span>
+        </div>
+        <div class="hero-metric">
+          <span class="metric-value" id="total-teams">0</span>
+          <span class="metric-label">teams registered</span>
+        </div>
+        <div class="hero-metric">
+          <span class="metric-value" id="active-tournaments">0</span>
+          <span class="metric-label">active events</span>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section class="section" id="create">
+        <div class="section-split">
+          <div class="card-3d panel-info">
+            <h2>Create a new tournament</h2>
+            <form id="tournament-form">
+              <label>Tournament name <input type="text" id="tournament-name" placeholder="e.g., MLN Spring Championship" required /></label>
+              <label>Description <textarea id="tournament-description" placeholder="Event details, rules, prizes..." rows="3"></textarea></label>
+              <label>Mode
+                <select id="tournament-mode">
+                  <option value="single">Single Elimination</option>
+                  <option value="double">Double Elimination</option>
+                  <option value="group">Group Stage</option>
+                </select>
+              </label>
+              <label>Registration start date <input type="date" id="registration-start" /></label>
+              <label>Registration end date <input type="date" id="registration-deadline" /></label>
+              <label>Tournament start date <input type="date" id="tournament-date" required /></label>
+              <label>Best of
+                <select id="best-of">
+                  <option value="1">Best of 1</option>
+                  <option value="2">Best of 2</option>
+                  <option value="3" selected>Best of 3</option>
+                  <option value="5">Best of 5</option>
+                </select>
+              </label>
+              <label>Max teams <input type="number" id="max-teams" placeholder="Leave empty for unlimited" /></label>
+              <button type="submit" class="button-primary">Create Tournament</button>
+            </form>
+          </div>
+
+          <div class="card-3d panel-info">
+            <div class="panel-header">
+              <h2>Your tournaments</h2>
+              <button id="clear-tournaments" class="button-secondary">Clear all</button>
+            </div>
+            <ul id="tournament-list" class="tournament-list"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MLN Team Registration</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="site-header">
+      <div class="brand">
+        <img src="logo.png" alt="MLN logo" class="brand-logo" />
+        <div>
+          <h1>Team Registration</h1>
+          <p>Register your squad for the next Mobile Legends tournament.</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rankings.html">Rankings</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="organizer.html">Organizer</a>
+      </nav>
+        <a href="#register">Sign Up</a>
+      </nav>
+    </header>
+
+    <section class="hero hero-compact card-3d" id="register">
+      <div>
+        <h2>Sign up your team with up to 7 players</h2>
+        <p>Fill in contact details, team captain information, and all squad members.</p>
+      </div>
+      <div class="hero-action">
+        <a class="button-primary" href="index.html">Go to Tournament Dashboard</a>
+      </div>
+    </section>
+
+    <main>
+      <section class="section">
+        <div class="section-split">
+          <div class="card-3d panel-info">
+            <h2>Team registration form</h2>
+            <form id="team-registration-form">
+              <label>Team name <input type="text" id="team-name" placeholder="Enter team name" required /></label>
+              <label>Team captain <input type="text" id="captain-name" placeholder="Captain name" required /></label>
+              <label>Contact phone <input type="tel" id="team-phone" placeholder="WhatsApp / phone" required /></label>
+              <label>Team tag <input type="text" id="team-tag" placeholder="Team tag or ML ID" /></label>
+              <div class="member-grid" id="member-grid"></div>
+              <button type="submit" class="button-primary">Register team</button>
+            </form>
+          </div>
+
+          <div class="card-3d panel-info">
+            <div class="panel-header">
+              <h2>Registered teams</h2>
+              <button id="clear-teams" class="button-secondary">Clear all</button>
+            </div>
+            <ul id="registration-list" class="team-list"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
